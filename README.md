@@ -3,7 +3,7 @@
 
 # TikTok Scraping Examples (Python & Node.js)
 
-[![HasData_bannner](banner.png)](https://hasdata.com/)
+[![HasData_bannner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
 
 This repo contains **working scraping examples** for TikTok using **Playwright** and **direct TikTok internal API calls**.  
 The scripts demonstrate how to capture TikTok API responses from the network layer, clean the data, and export structured JSON.
@@ -167,11 +167,11 @@ Adjust the `keyword` and timeout settings before running the scraper to ensure a
 
 ## Disclaimer
 
-These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal).
+These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme).
 
 
 ## 📎 More Resources
 
-* [How to Scrape TikTok with Python](https://hasdata.com/blog/tiktok-scraping-python)
-* [Join the community on Discord](https://hasdata.com/join-discord)
+* [How to Scrape TikTok with Python](https://hasdata.com/blog/tiktok-scraping-python?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
+* [Join the community on Discord](https://hasdata.com/join-discord?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
 * [Star this repo if helpful ⭐](#)
