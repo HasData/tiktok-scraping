@@ -3,6 +3,10 @@
 
 # TikTok Scraping Examples (Python & Node.js)
 
+To get TikTok data as JSON without writing a scraper, use the [TikTok Scraper API](https://hasdata.com/apis/tiktok-scraper-api?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping) | [API documentation](https://docs.hasdata.com/apis/tiktok/profile?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping)
+
 [![HasData_bannner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
 
 This repo contains **working scraping examples** for TikTok using **Playwright** and **direct TikTok internal API calls**.  
