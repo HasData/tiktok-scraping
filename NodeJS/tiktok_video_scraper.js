@@ -4,7 +4,7 @@ const fs = require("fs");
 
 const profileUrl = "https://www.tiktok.com/@funny_funny66066";
 
-// Get your API key at https://hasdata.com/sign-up
+// Get your API key at https://app.hasdata.com/sign-up
 const apiKey = "YOUR-API-KEY";
 const apiUrl = "https://api.hasdata.com/scrape/web";
 

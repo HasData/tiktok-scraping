@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 
 profile_url = "https://www.tiktok.com/@funny_funny66066"  # Target account URL
 
-# Get your API key at https://hasdata.com/sign-up
+# Get your API key at https://app.hasdata.com/sign-up
 api_key = "YOUR-API-KEY"
 api_url = "https://api.hasdata.com/scrape/web"
 

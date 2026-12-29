@@ -1,5 +1,5 @@
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
-![Node.js](https://img.shields.io/badge/node.js-18+-green)
+![Node.js](https://img.shields.io/badge/node.js-22.12+-green)
 
 # TikTok Scraping Examples (Python & Node.js)
 
@@ -26,23 +26,23 @@ The profile and video examples fetch pages through the [HasData Web Scraping API
 
 ## Requirements
 
-- **Python 3.8+**
+- **Python 3.11+**
 - **pip**
-- **Node.js 18+**
+- **Node.js 22.12+**
 - **npm** or **yarn**
 - Playwright installed with browser dependencies:
 
 ### Python:
 ```bash
-pip install playwright
-playwright install
+pip install playwright requests beautifulsoup4
+playwright install chromium
 ```
 
 ### Node.js
 
 ```bash
-npm install playwright
-npx playwright install
+npm install playwright axios cheerio
+npx playwright install chromium
 ```
 
 ## Project Structure
@@ -50,11 +50,11 @@ npx playwright install
 The project is organized into two main folders: one for Python scripts and one for Node.js. Both have identical folder structures and contain the same functionality, but in different languages.
 
 ```
-tiktok-scraper/
+tiktok-scraping/
 │
 ├── NodeJS/
 │   ├── tiktok_comments_scraper.js      # Scrape TikTok comments
-│   ├── tiktok_profile_scraper.js       # Scrape profile details and videos
+│   ├── tiktok_profile_scraper.js       # Scrape profile details
 │   ├── tiktok_search_scraper.js        # Capture TikTok search results
 │   ├── tiktok_video_downloader.js      # Download TikTok videos
 │   └── tiktok_video_scraper.js         # General video scraping utilities
@@ -72,15 +72,14 @@ tiktok-scraper/
 
 ## Tiktok Profile Scraper
 
-This section covers the scripts that fetch TikTok profile data, including user details and uploaded videos.  
-The scripts use the HasData API to render the profile page and extract the `secUid`, which is then used to paginate through the user's video list.
+The scripts use the HasData API to render the profile page and save the user details to `tiktok_user_detail.json`.
 
 The table below lists the key variables you can configure to adjust the scraping behavior:
 
 | Variable / Key   | Meaning / What You May Change                                                     |
 | ---------------- | --------------------------------------------------------------------------------- |
-| `targetUrl`      | TikTok profile URL you want to scrape. Change for different accounts.             |
-| `apiKey`         | Your HasData API key. Required for authentication.                                |
+| `url` / `targetUrl` | TikTok profile URL you want to scrape. Change for different accounts.             |
+| `api_key` / `apiKey` | Your HasData API key. Required for authentication.                                |
 | `proxyType`      | Proxy mode. “residential” is best for TikTok, but you can change to `datacenter`. |
 | `proxyCountry`   | Country for proxy routing (e.g., `"DE"`, `"US"`, `"FR"`).                         |
 | `wait`           | Delay in milliseconds to let JS render. Increase if TikTok loads slowly.          |
