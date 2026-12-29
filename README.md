@@ -8,6 +8,10 @@
 This repo contains **working scraping examples** for TikTok using **Playwright** and **direct TikTok internal API calls**.  
 The scripts demonstrate how to capture TikTok API responses from the network layer, clean the data, and export structured JSON.
 
+The profile and video examples fetch pages through the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme-link) and need an API key. To get an account's videos as JSON by handle, without parsing a page, use the [HasData TikTok Scraper API](https://hasdata.com/apis/tiktok-scraper-api?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme-link).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme-link) · [TikTok Posts documentation](https://docs.hasdata.com/apis/tiktok/posts?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme-link)
+
 ## Table of Contents
 
 - [Requirements](#requirements)
