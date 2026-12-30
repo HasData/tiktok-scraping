@@ -18,7 +18,7 @@ The profile and video examples fetch pages through the [HasData Web Scraping API
 - [Project Structure](#project-structure)
 - [TikTok Profile Scraper](#tiktok-profile-scraper)
 - [TikTok Video Scraper](#tiktok-video-scraper)
-- [TikTok Video Downloader](#tiktok-video-dowloader)
+- [TikTok Video Downloader](#tiktok-video-downloader)
 - [TikTok Comments Scraper](#tiktok-comments-scraper)
 - [TikTok Search Scraper](#tiktok-search-scraper)
 - [Disclaimer](#disclaimer)
@@ -109,7 +109,7 @@ The table below lists the key variables you can configure:
 You can find the full Python and Node.js scripts in the `Python/` and `NodeJS/` folders.  
 Adjust these variables before running the scraper to ensure all videos are properly fetched.
 
-## TikTok Video Dowloader
+## TikTok Video Downloader
 
 This section covers the scripts that download TikTok videos to your local machine.  
 The downloader reads the structured metadata JSON file produced by the video scraper (`videos_clean_full.json`) and saves each video as an `.mp4` file in the designated folder.  
@@ -177,4 +177,4 @@ These examples are for **educational purposes** only. Learn more about [the lega
 
 * [How to Scrape TikTok with Python](https://hasdata.com/blog/tiktok-scraping-python?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
 * [Join the community on Discord](https://hasdata.com/join-discord?utm_source=github&utm_medium=syndication&utm_campaign=tiktok-scraping-python&utm_content=tiktok-scraping-readme)
-* [Star this repo if helpful ⭐](#)
+* [Star this repo if helpful ⭐](https://github.com/HasData/tiktok-scraping)
